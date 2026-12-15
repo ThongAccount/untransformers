@@ -17,7 +17,7 @@ model than the one that was trained, and call it "good enough."
 
 UnTransformers reverses the axis:
 
-> **Bend the model until it fits the machine.**
+> **Bend the machine to fit the model.**
 
 ---
 
